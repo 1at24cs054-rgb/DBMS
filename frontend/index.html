@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Premium Authentication System</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="A clean, secure, and modern login portal with soft pastel aesthetics and custom validation.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Card Layout -->
+  <main class="card-container" id="login-card">
+    <header class="card-header">
+      <div class="brand-logo" aria-hidden="true">🔑</div>
+      <h1 class="card-title">Welcome Back</h1>
+      <p class="card-subtitle">Please enter your details to sign in</p>
+    </header>
+
+    <!-- Login Form -->
+    <form id="login-form" novalidate>
+      
+      <!-- Email Input -->
+      <div class="form-group">
+        <label for="email" class="form-label">Email Address</label>
+        <div class="input-wrapper">
+          <input 
+            type="email" 
+            id="email" 
+            class="form-input" 
+            placeholder="name@example.com" 
+            required 
+            autocomplete="email"
+          >
+          <span class="input-icon" aria-hidden="true">📧</span>
+        </div>
+      </div>
+
+      <!-- Password Input -->
+      <div class="form-group">
+        <label for="password" class="form-label">Password</label>
+        <div class="input-wrapper">
+          <input 
+            type="password" 
+            id="password" 
+            class="form-input" 
+            placeholder="••••••••" 
+            required 
+            autocomplete="current-password"
+          >
+          <span class="input-icon" aria-hidden="true">🔒</span>
+          <button 
+            type="button" 
+            class="password-toggle-btn" 
+            data-target="password" 
+            aria-label="Show Password"
+          >👁️</button>
+        </div>
+      </div>
+
+      <!-- Forgot Password Option -->
+      <div class="form-options">
+        <a href="forgot-password.html" class="forgot-password-link">Forgot password?</a>
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" class="btn btn-primary" id="login-submit-btn">
+        <span>Sign In</span>
+        <span aria-hidden="true">→</span>
+      </button>
+
+    </form>
+
+    <!-- Footer redirect link -->
+    <footer class="card-footer">
+      <span>Don't have an account?</span>
+      <a href="signup.html" class="card-footer-link">Register here</a>
+    </footer>
+  </main>
+
+  <!-- Load Scripts -->
+  <script src="js/toast.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

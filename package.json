@@ -1,0 +1,19 @@
+{
+  "name": "dbms-login-signup",
+  "version": "1.0.0",
+  "description": "A modern and elegant Login & Signup Web Application with a soft pastel UI theme",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^7.5.1"
+  }
+}

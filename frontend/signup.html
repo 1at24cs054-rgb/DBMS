@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - Premium Authentication System</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Join us by creating a secure account. Simple and modern signup page.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Card Layout -->
+  <main class="card-container" id="signup-card">
+    <header class="card-header">
+      <div class="brand-logo" aria-hidden="true">✨</div>
+      <h1 class="card-title">Create Account</h1>
+      <p class="card-subtitle">Fill in your details below to get started</p>
+    </header>
+
+    <!-- Signup Form -->
+    <form id="signup-form" novalidate>
+      
+      <!-- Name Input -->
+      <div class="form-group">
+        <label for="name" class="form-label">Full Name</label>
+        <div class="input-wrapper">
+          <input 
+            type="text" 
+            id="name" 
+            class="form-input" 
+            placeholder="John Doe" 
+            required 
+            autocomplete="name"
+          >
+          <span class="input-icon" aria-hidden="true">👤</span>
+        </div>
+      </div>
+
+      <!-- Email Input -->
+      <div class="form-group">
+        <label for="email" class="form-label">Email Address</label>
+        <div class="input-wrapper">
+          <input 
+            type="email" 
+            id="email" 
+            class="form-input" 
+            placeholder="name@example.com" 
+            required 
+            autocomplete="email"
+          >
+          <span class="input-icon" aria-hidden="true">📧</span>
+        </div>
+      </div>
+
+      <!-- Password Input -->
+      <div class="form-group">
+        <label for="password" class="form-label">Password</label>
+        <div class="input-wrapper">
+          <input 
+            type="password" 
+            id="password" 
+            class="form-input" 
+            placeholder="Min. 6 characters" 
+            required 
+            autocomplete="new-password"
+          >
+          <span class="input-icon" aria-hidden="true">🔒</span>
+          <button 
+            type="button" 
+            class="password-toggle-btn" 
+            data-target="password" 
+            aria-label="Show Password"
+          >👁️</button>
+        </div>
+      </div>
+
+      <!-- Confirm Password Input -->
+      <div class="form-group">
+        <label for="confirmPassword" class="form-label">Confirm Password</label>
+        <div class="input-wrapper">
+          <input 
+            type="password" 
+            id="confirmPassword" 
+            class="form-input" 
+            placeholder="Repeat password" 
+            required 
+            autocomplete="new-password"
+          >
+          <span class="input-icon" aria-hidden="true">🔄</span>
+          <button 
+            type="button" 
+            class="password-toggle-btn" 
+            data-target="confirmPassword" 
+            aria-label="Show Confirm Password"
+          >👁️</button>
+        </div>
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" class="btn btn-primary" id="signup-submit-btn">
+        <span>Register</span>
+        <span aria-hidden="true">→</span>
+      </button>
+
+    </form>
+
+    <!-- Footer redirect link -->
+    <footer class="card-footer">
+      <span>Already have an account?</span>
+      <a href="index.html" class="card-footer-link">Login here</a>
+    </footer>
+  </main>
+
+  <!-- Load Scripts -->
+  <script src="js/toast.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

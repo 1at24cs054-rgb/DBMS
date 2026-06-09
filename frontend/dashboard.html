@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Premium Authentication System</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Dashboard Container -->
+  <main class="dashboard-container">
+    
+    <!-- Top Navigation Header -->
+    <header class="dashboard-nav">
+      <div class="user-profile-badge">
+        <div class="avatar-circle" id="user-avatar" aria-hidden="true">-</div>
+        <div class="avatar-info">
+          <span class="avatar-name" id="user-display-name">Loading...</span>
+          <span class="avatar-email" id="user-display-email">...</span>
+        </div>
+      </div>
+      <button class="btn btn-secondary logout-btn" id="logout-btn">
+        <span>Logout</span> <span>🚪</span>
+      </button>
+    </header>
+
+    <!-- Welcome Content -->
+    <section class="welcome-section">
+      <h1 class="welcome-title" id="welcome-message">Welcome to your Dashboard</h1>
+      <p class="welcome-desc">
+        You have successfully logged into the system.
+      </p>
+    </section>
+
+    <!-- Project Demo Statistics Grid -->
+    <section class="grid-stats" aria-label="Account status indicators">
+      
+      <!-- Database Connection Stat -->
+      <article class="stat-card">
+        <div class="stat-icon" aria-hidden="true">🔌</div>
+        <span class="stat-label">Database Connection</span>
+        <span class="stat-value">MySQL Active</span>
+      </article>
+
+    </section>
+
+  </main>
+
+  <!-- Load Scripts -->
+  <script src="js/toast.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
